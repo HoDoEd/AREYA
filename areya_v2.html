@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Дерево целей — парк «АРЕЯ» (схема)</title>
+  <style>
+    body { margin: 0; background: #f4f4f4; font-family: "Segoe UI", Arial, sans-serif; color: #111; }
+    .page { max-width: 1500px; margin: 0 auto; padding: 24px 16px; }
+    h1.doc { text-align: center; font-size: 20px; margin: 0 0 4px; font-weight: 600; }
+    p.doc-sub { text-align: center; margin: 0 0 16px; font-size: 13px; color: #444; }
+    .panel { background: #e9e9e9; border: 1px solid #cfcfcf; padding: 26px 14px 30px; }
+    .panel h2 { text-align: center; margin: 0 0 2px; font-size: 18px; letter-spacing: 2px; }
+    .panel p.sub { text-align: center; margin: 0 0 10px; font-size: 12.5px; color: #333; }
+    .mission { text-align: center; font-size: 12.5px; color: #333; margin: 0 auto 4px; max-width: 900px; }
+
+    /* Область прокрутки: переполнение уходит только вправо и полностью доступно */
+    .chart-scroll { overflow-x: auto; padding-bottom: 6px; }
+
+    /* ИСПРАВЛЕНО: центрирование через max-content + auto-поля вместо justify-content: center.
+       Когда схема уже контейнера — она центрируется; когда шире — прижимается влево
+       и корректно скроллится, первый блок не обрезается. */
+    .chart { width: max-content; min-width: 100%; margin: 0 auto; padding: 6px 10px 0; }
+
+    .chart ul { display: flex; justify-content: center; position: relative; padding-top: 26px; margin: 0; }
+    .chart li { list-style: none; position: relative; padding: 26px 7px 0; text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .chart li::before, .chart li::after { content: ''; position: absolute; top: 0; right: 50%; width: 50%; height: 26px; border-top: 1.6px solid #444; }
+    .chart li::after { right: auto; left: 50%; border-left: 1.6px solid #444; }
+    .chart li:only-child::before, .chart li:only-child::after { display: none; }
+    .chart li:only-child { padding-top: 0; }
+    .chart li:first-child::before, .chart li:last-child::after { border: 0 none; }
+    .chart li:last-child::before { border-right: 1.6px solid #444; border-radius: 0 6px 0 0; }
+    .chart li:first-child::after { border-radius: 6px 0 0 0; }
+    .chart ul ul::before { content: ''; position: absolute; top: 0; left: 50%; border-left: 1.6px solid #444; width: 0; height: 26px; }
+    .box { position: relative; background: #fff; border: 1.6px solid #333; border-radius: 2px; padding: 9px 10px; font-size: 12.5px; line-height: 1.35; width: 260px; box-shadow: 0 1px 0 rgba(0,0,0,.15); }
+    .box::before { content: ''; position: absolute; top: -9px; left: 50%; margin-left: -6px; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 8px solid #444; }
+    .box.root { width: 380px; font-weight: 600; font-size: 13.5px; }
+    .box.root::before { display: none; }
+    .box.leaf { width: 170px; font-size: 11.5px; }
+    .legend { margin-top: 14px; font-size: 12px; color: #333; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1 class="doc">Пример построения дерева целей</h1>
+    <p class="doc-sub">Парк развлечений «АРЕЯ», Самара · команда ядра — 4 человека · горизонт — 6 месяцев до открытия сезона</p>
+
+    <div class="panel">
+      <h2>ДЕРЕВО ЦЕЛЕЙ</h2>
+      <p class="sub">Построение дерева целей</p>
+      <p class="mission">
+        Миссия: дать самарцам и гостям города пространство ярких эмоций и безопасного семейного отдыха,
+        где каждый визит в парк «АРЕЯ» становится событием
+      </p>
+
+      <div class="chart-scroll">
+        <div class="chart">
+          <ul>
+            <li>
+              <div class="box root">Открыть парк развлечений «АРЕЯ» в Самаре</div>
+              <ul>
+                <li>
+                  <div class="box">Подготовить территорию парка и аттракционы</div>
+                  <ul>
+                    <li><div class="box leaf">Выбрать площадку и заключить договор аренды</div></li>
+                    <li><div class="box leaf">Смонтировать и сертифицировать 5 аттракционов</div></li>
+                    <li><div class="box leaf">Подвести сети: свет, навигация, кассы, ограждения</div></li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="box">Обеспечить безопасность и качественный сервис</div>
+                  <ul>
+                    <li><div class="box leaf">Утвердить регламенты безопасности и осмотров</div></li>
+                    <li><div class="box leaf">Нанять и обучить ядро (4 чел.) и сезонный штат</div></li>
+                    <li><div class="box leaf">Внедрить билетную систему и стандарты сервиса</div></li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="box">Сформировать спрос и финансовую устойчивость</div>
+                  <ul>
+                    <li><div class="box leaf">Запустить бренд и рекламные кампании в Самаре</div></li>
+                    <li><div class="box leaf">Открыть онлайн-продажу билетов и лояльность</div></li>
+                    <li><div class="box leaf">Выйти на 3 000 гостей/мес и положительную юнит-экономику</div></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="legend">
+        Схема построена в стиле примера №1: прямоугольные блоки трёх уровней, иерархические соединители со стрелками.
+        Верхний блок — корневая цель создания бизнеса, второй уровень — стратегические цели, третий уровень — тактические задачи.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
