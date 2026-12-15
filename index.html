@@ -9,11 +9,13 @@
     * { box-sizing: border-box; }
     body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.45; }
     .page { max-width: 1200px; margin: 0 auto; padding: 20px; }
+    .topnav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 0 0 16px; }
+    .nav-btn { padding: 9px 16px; border-radius: 10px; border: 1.6px solid #7c2d12; background: #fff; color: #7c2d12; font-weight: 700; font-size: 13px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.12); transition: background .15s ease, color .15s ease; }
+    .nav-btn:hover { background: #7c2d12; color: #fff; }
+    .nav-btn.active { background: #7c2d12; color: #fff; cursor: default; }
     .hero { background: linear-gradient(135deg, #b45309, #dc2626); color: #fff; padding: 26px; border-radius: 18px; box-shadow: 0 10px 25px rgba(180, 83, 9, .18); margin-bottom: 20px; }
     .hero h1 { margin: 0 0 10px; font-size: 30px; line-height: 1.2; }
     .hero p { margin: 0; max-width: 900px; color: rgba(255,255,255,.93); }
-    .btn-switch { display: inline-block; margin-top: 16px; padding: 10px 18px; background: #fff; color: #7c2d12; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,.18); transition: transform .15s ease, box-shadow .15s ease; }
-    .btn-switch:hover { transform: translateY(-2px); box-shadow: 0 7px 16px rgba(0,0,0,.22); }
     .card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 18px; margin-bottom: 20px; box-shadow: 0 6px 18px rgba(15,23,42,.05); }
     h2 { margin: 0 0 12px; font-size: 22px; }
     h3 { margin: 0 0 8px; font-size: 17px; }
@@ -50,14 +52,19 @@
 </head>
 <body>
   <div class="page">
+    <nav class="topnav">
+      <a class="nav-btn active" href="index.html">Вариант 1: дерево целей</a>
+      <a class="nav-btn" href="areya_v2.html">Вариант 2: схема</a>
+      <a class="nav-btn" href="com.html">Коммуникации: таблица</a>
+    </nav>
+
     <header class="hero">
       <h1>Дерево целей: парк развлечений «АРЕЯ», Самара</h1>
       <p>
-        Создание бизнеса: команда ядра — 4 человека, горизонт запуска — 6 месяцев до старта первого сезона.
+        Управленческий пример создания бизнеса: команда ядра — 4 человека, горизонт запуска — 6 месяцев до старта первого сезона.
         Задача — сформулировать миссию, декомпозировать её на цели первого уровня, определить признаки и целевую переменную
         для контроля достижимости и задать тактические задачи с учётом ограничений.
       </p>
-      <a class="btn-switch" href="areya_v2.html">Открыть вариант 2 →</a>
     </header>
 
     <main>
@@ -377,7 +384,7 @@
         </div>
 
         <div class="note">
-          Правило управления: если прогнозная вероятность достижения цели первого уровня ниже 0.7,
+          Правило управления: если прогнозная вероятность достижения цели первого уровня ниже 0,7,
           пересматриваются ресурсы, срок, объём работ или набор тактических задач.
         </div>
       </section>
